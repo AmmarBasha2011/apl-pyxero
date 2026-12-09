@@ -1,20 +1,20 @@
 {
-  "name": "pyxero",
-  "package": "pyxero",
-  "version": "1.0.0",
-  "title": "مكتبة pyxero — مكتبة xero للغة APL للغة APL",
-  "description": "مكتبة xero للغة APL. كلمات عربية للغة APL تلف حزمة xero.",
-  "entry": "pyxero_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyxero"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyxero"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyxero"
+ "name": "pyxero",
+ "package": "pyxero",
+ "version": "1.0.0",
+ "title": "مكتبة pyxero للغة APL",
+ "description": "مكتبة xero للغة APL. كلمات عربية للغة APL تلف حزمة xero.",
+ "entry": "pyxero_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyxero"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyxero"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyxero"
 }
